@@ -1,0 +1,16 @@
+FRATELLI DELLA VITA — PROMOCIÓN 2026
+Colegio Sagrado Corazón de La Molina
+
+INSTALACIÓN
+1. Descomprime este ZIP.
+2. Sube los archivos y la carpeta assets/ al directorio público de tu hosting (normalmente public_html, www o htdocs). Conserva la estructura.
+3. Abre la URL de tu dominio o subcarpeta; index.html es la página de inicio.
+4. Toca Iniciar homenaje para reproducir la música y el pase automático.
+
+No requiere PHP, base de datos, npm, instalación ni servicios externos.
+Se adapta a teléfonos en vertical (9:16). 26 alumnos × 7 segundos = 182 segundos.
+Música instrumental original incluida en assets/homenaje.mp3.
+Para cambiar la música, sustituye ese archivo por otro MP3 del mismo nombre.
+La música comienza con el botón Iniciar homenaje por las restricciones de reproducción automática de los navegadores móviles.
+
+IMPORTANTE: el ZIP es una web estática sin autenticación propia. Si el hosting es público, las fotografías y nombres podrán ser visibles para cualquier persona con acceso a la URL. Configura acceso protegido si deseas mantener la privacidad de los estudiantes.

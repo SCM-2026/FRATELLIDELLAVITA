@@ -1,1 +1,44 @@
-
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0806">
+<meta name="description" content="Homenaje a los 26 graduados de la promoción Fratelli della Vita 2026 del Colegio Sagrado Corazón de La Molina.">
+<title>Fratelli della Vita · Promoción 2026</title>
+<link rel="preload" as="image" href="assets/portada.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="experience" aria-label="Homenaje de graduación">
+  <header class="topbar"><span class="heart" aria-hidden="true">♥</span><span>FRATELLI DELLA VITA</span><span class="year">2026</span></header>
+  <section class="stage" id="stage" aria-label="Diapositivas de graduación">
+    <div class="portrait" id="portrait">
+      <img class="slide shown" id="slideA" src="assets/portada.webp" alt="Portada oficial con los 26 estudiantes y el escudo del colegio" fetchpriority="high">
+      <img class="slide" id="slideB" alt="" aria-hidden="true">
+      <div class="shine" aria-hidden="true"></div>
+    </div>
+    <button id="prevTouch" class="touch-zone left" aria-label="Estudiante anterior" hidden></button>
+    <button id="nextTouch" class="touch-zone right" aria-label="Estudiante siguiente" hidden></button>
+  </section>
+  <section class="intro" id="intro">
+    <button class="start" id="start"><span class="play-symbol" aria-hidden="true">▶</span> Iniciar homenaje</button>
+    <p id="introNote">26 graduados · 7 segundos por estudiante · Con música</p>
+  </section>
+  <section class="player" id="player" hidden aria-label="Controles de reproducción">
+    <div class="timeline"><span id="counter">01 / 26</span><div class="progress" id="progress" role="progressbar" aria-label="Tiempo de la diapositiva" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0"><i id="bar"></i></div><span id="seconds">0:07</span></div>
+    <div class="controls">
+      <button id="previous" class="control" aria-label="Anterior" title="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 5v14M19 5 9 12l10 7z"/></svg></button>
+      <button id="play" class="control primary" aria-label="Pausar" title="Pausar"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h4v14H7zm6 0h4v14h-4z"/></svg></button>
+      <button id="next" class="control" aria-label="Siguiente" title="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 5v14M5 5l10 7-10 7z"/></svg></button>
+      <span class="divider"></span>
+      <button id="music" class="control" aria-label="Silenciar música" title="Silenciar música"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 10v4h4l5 4V6l-5 4zM16 9a4 4 0 0 1 0 6M18.5 6a8 8 0 0 1 0 12"/></svg></button>
+      <button id="fullscreen" class="control" aria-label="Pantalla completa" title="Pantalla completa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button>
+      <button id="home" class="control" aria-label="Volver a portada" title="Volver a portada"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 11 9-8 9 8M6 10v10h12V10M10 20v-6h4v6"/></svg></button>
+    </div>
+    <span id="announce" class="sr-only" aria-live="polite"></span>
+  </section>
+  <audio id="soundtrack" src="assets/homenaje.mp3" preload="metadata" loop></audio>
+</main>
+<script src="app.js" defer></script>
+</body>
+</html>
